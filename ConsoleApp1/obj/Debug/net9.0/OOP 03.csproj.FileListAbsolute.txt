@@ -1,0 +1,14 @@
+C:\Users\fc\Desktop\OOP 03\ConsoleApp1\ConsoleApp1\bin\Debug\net9.0\OOP 03.exe
+C:\Users\fc\Desktop\OOP 03\ConsoleApp1\ConsoleApp1\bin\Debug\net9.0\OOP 03.deps.json
+C:\Users\fc\Desktop\OOP 03\ConsoleApp1\ConsoleApp1\bin\Debug\net9.0\OOP 03.runtimeconfig.json
+C:\Users\fc\Desktop\OOP 03\ConsoleApp1\ConsoleApp1\bin\Debug\net9.0\OOP 03.dll
+C:\Users\fc\Desktop\OOP 03\ConsoleApp1\ConsoleApp1\bin\Debug\net9.0\OOP 03.pdb
+C:\Users\fc\Desktop\OOP 03\ConsoleApp1\ConsoleApp1\obj\Debug\net9.0\OOP 03.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\fc\Desktop\OOP 03\ConsoleApp1\ConsoleApp1\obj\Debug\net9.0\OOP 03.AssemblyInfoInputs.cache
+C:\Users\fc\Desktop\OOP 03\ConsoleApp1\ConsoleApp1\obj\Debug\net9.0\OOP 03.AssemblyInfo.cs
+C:\Users\fc\Desktop\OOP 03\ConsoleApp1\ConsoleApp1\obj\Debug\net9.0\OOP 03.csproj.CoreCompileInputs.cache
+C:\Users\fc\Desktop\OOP 03\ConsoleApp1\ConsoleApp1\obj\Debug\net9.0\OOP 03.dll
+C:\Users\fc\Desktop\OOP 03\ConsoleApp1\ConsoleApp1\obj\Debug\net9.0\refint\OOP 03.dll
+C:\Users\fc\Desktop\OOP 03\ConsoleApp1\ConsoleApp1\obj\Debug\net9.0\OOP 03.pdb
+C:\Users\fc\Desktop\OOP 03\ConsoleApp1\ConsoleApp1\obj\Debug\net9.0\OOP 03.genruntimeconfig.cache
+C:\Users\fc\Desktop\OOP 03\ConsoleApp1\ConsoleApp1\obj\Debug\net9.0\ref\OOP 03.dll
