@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\fc\\Desktop\\OOP 03\\ConsoleApp1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{85B6F8EA-A446-485E-81BD-61B8F788A0C9}|ConsoleApp1\\ConsoleApp1.csproj|c:\\users\\fc\\desktop\\oop 03\\consoleapp1\\consoleapp1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85B6F8EA-A446-485E-81BD-61B8F788A0C9}|ConsoleApp1\\ConsoleApp1.csproj|solutionrelative:consoleapp1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85B6F8EA-A446-485E-81BD-61B8F788A0C9}|ConsoleApp1\\OOP 03.csproj|c:\\users\\fc\\desktop\\oop 03\\consoleapp1\\consoleapp1\\securitylevel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85B6F8EA-A446-485E-81BD-61B8F788A0C9}|ConsoleApp1\\OOP 03.csproj|solutionrelative:consoleapp1\\securitylevel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85B6F8EA-A446-485E-81BD-61B8F788A0C9}|ConsoleApp1\\OOP 03.csproj|c:\\users\\fc\\desktop\\oop 03\\consoleapp1\\consoleapp1\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85B6F8EA-A446-485E-81BD-61B8F788A0C9}|ConsoleApp1\\OOP 03.csproj|solutionrelative:consoleapp1\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85B6F8EA-A446-485E-81BD-61B8F788A0C9}|ConsoleApp1\\OOP 03.csproj|c:\\users\\fc\\desktop\\oop 03\\consoleapp1\\consoleapp1\\gender.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85B6F8EA-A446-485E-81BD-61B8F788A0C9}|ConsoleApp1\\OOP 03.csproj|solutionrelative:consoleapp1\\gender.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85B6F8EA-A446-485E-81BD-61B8F788A0C9}|ConsoleApp1\\OOP 03.csproj|c:\\users\\fc\\desktop\\oop 03\\consoleapp1\\consoleapp1\\hiredate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85B6F8EA-A446-485E-81BD-61B8F788A0C9}|ConsoleApp1\\OOP 03.csproj|solutionrelative:consoleapp1\\hiredate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\Users\\fc\\Desktop\\OOP 03\\ConsoleApp1\\ConsoleApp1\\Employee.cs",
+              "RelativeDocumentMoniker": "ConsoleApp1\\Employee.cs",
+              "ToolTip": "C:\\Users\\fc\\Desktop\\OOP 03\\ConsoleApp1\\ConsoleApp1\\Employee.cs",
+              "RelativeToolTip": "ConsoleApp1\\Employee.cs",
+              "ViewState": "AgIAABUAAAAAMzMzMzMTwBoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T03:02:43.019Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Gender.cs",
+              "DocumentMoniker": "C:\\Users\\fc\\Desktop\\OOP 03\\ConsoleApp1\\ConsoleApp1\\Gender.cs",
+              "RelativeDocumentMoniker": "ConsoleApp1\\Gender.cs",
+              "ToolTip": "C:\\Users\\fc\\Desktop\\OOP 03\\ConsoleApp1\\ConsoleApp1\\Gender.cs",
+              "RelativeToolTip": "ConsoleApp1\\Gender.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T03:00:58.979Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "HireDate.cs",
+              "DocumentMoniker": "C:\\Users\\fc\\Desktop\\OOP 03\\ConsoleApp1\\ConsoleApp1\\HireDate.cs",
+              "RelativeDocumentMoniker": "ConsoleApp1\\HireDate.cs",
+              "ToolTip": "C:\\Users\\fc\\Desktop\\OOP 03\\ConsoleApp1\\ConsoleApp1\\HireDate.cs",
+              "RelativeToolTip": "ConsoleApp1\\HireDate.cs",
+              "ViewState": "AgIAAAYAAABgZmZmZmYkwBEAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T02:54:03.757Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SecurityLevel.cs",
+              "DocumentMoniker": "C:\\Users\\fc\\Desktop\\OOP 03\\ConsoleApp1\\ConsoleApp1\\SecurityLevel.cs",
+              "RelativeDocumentMoniker": "ConsoleApp1\\SecurityLevel.cs",
+              "ToolTip": "C:\\Users\\fc\\Desktop\\OOP 03\\ConsoleApp1\\ConsoleApp1\\SecurityLevel.cs",
+              "RelativeToolTip": "ConsoleApp1\\SecurityLevel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T02:51:43.994Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\fc\\Desktop\\OOP 03\\ConsoleApp1\\ConsoleApp1\\Program.cs",
+              "RelativeDocumentMoniker": "ConsoleApp1\\Program.cs",
+              "ToolTip": "C:\\Users\\fc\\Desktop\\OOP 03\\ConsoleApp1\\ConsoleApp1\\Program.cs",
+              "RelativeToolTip": "ConsoleApp1\\Program.cs",
+              "ViewState": "AgIAAAYAAACgmZmZmZkvwBwAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T02:37:33.114Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
